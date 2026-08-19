@@ -1,0 +1,196 @@
+/* =================================================================
+   Smith House Painting and Remodeling LLC
+   Design system tokens (ui-ux-pro-max: Soft UI Evolution + Brand)
+   ================================================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img, svg { display: block; max-width: 100%; height: auto; }
+button { font: inherit; cursor: pointer; background: none; border: none; padding: 0; color: inherit; }
+a { color: inherit; text-decoration: none; }
+input, textarea, select { font: inherit; color: inherit; }
+
+:root {
+  /* ----- Brand palette ----- */
+  --navy-900: #0F172A;
+  --navy-800: #1E293B;
+  --navy-700: #334155;
+  --navy-600: #475569;
+  --slate-500: #64748B;
+  --slate-400: #94A3B8;
+  --slate-300: #CBD5E1;
+  --slate-200: #E2E8F0;
+  --slate-100: #F1F5F9;
+  --slate-50:  #F8FAFC;
+  --paper:     #FFFFFF;
+
+  --orange-600: #C24A22;
+  --orange-500: #E25C2B;
+  --orange-400: #ED7B4D;
+  --orange-100: #FCE6DC;
+
+  --success: #15803D;
+  --gold: #D4A437;
+
+  --ink: var(--navy-900);
+  --ink-muted: var(--navy-600);
+  --ink-quiet: var(--slate-500);
+  --paper-muted: rgba(255, 255, 255, 0.78);
+  --paper-quiet: rgba(255, 255, 255, 0.56);
+  --line: var(--slate-200);
+  --line-strong: var(--slate-300);
+  --line-inv: rgba(255, 255, 255, 0.14);
+
+  --display: 'Lexend', 'Inter', system-ui, -apple-system, sans-serif;
+  --body:    'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, sans-serif;
+
+  --container: 1280px;
+  --gutter: clamp(20px, 4vw, 56px);
+
+  --space-section: clamp(72px, 10vw, 128px);
+  --space-block:   clamp(36px, 5vw, 64px);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-quick: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 10px 25px -5px rgba(15, 23, 42, 0.10), 0 8px 10px -6px rgba(15, 23, 42, 0.06);
+  --shadow-xl: 0 25px 50px -12px rgba(15, 23, 42, 0.20);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  font-family: var(--body);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+  overflow-x: hidden;
+  background: var(--paper);
+}
+
+::selection { background: var(--orange-500); color: var(--paper); }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+
+.eyebrow {
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--orange-500);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+}
+.eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+}
+
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.lead {
+  font-size: clamp(16px, 1.2vw, 19px);
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 60ch;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+section { padding-block: var(--space-section); position: relative; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  background: var(--orange-500);
+  color: var(--paper);
+  border: 2px solid var(--orange-500);
+  border-radius: var(--radius-md);
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 220ms var(--ease-quick),
+              border-color 220ms var(--ease-quick),
+              transform 220ms var(--ease-quick),
+              box-shadow 220ms var(--ease-quick);
+  box-shadow: var(--shadow-md);
+  white-space: nowrap;
+}
+.btn:hover {
+  background: var(--orange-600);
+  border-color: var(--orange-600);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lg);
+}
+.btn:focus-visible {
+  outline: 3px solid var(--orange-400);
+  outline-offset: 3px;
+}
+
+.btn--inv {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--paper);
+}
+.btn--inv:hover {
+  background: var(--orange-500);
+  color: var(--paper);
+  border-color: var(--orange-500);
+}
+
+.btn .arrow { transition: transform 220ms var(--ease-quick); }
+.btn:hover .arrow { transform: translateX(3px); }
+
+.italic { font-style: italic; }
+.no-wrap { white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
