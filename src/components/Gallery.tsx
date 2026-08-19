@@ -1,67 +1,68 @@
 import { motion } from 'motion/react'
+import { asset } from '../lib/asset'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
 // Mix of real Smith House Painting jobs + generated supporting visuals.
 const items = [
   {
-    src: '/finished-wide.jpeg',
+    src: asset('/finished-wide.jpeg'),
     title: 'Modern Navy Farmhouse',
     loc: 'Wake County, NC',
     tag: 'Exterior',
     cls: 'gi-col-7 gi-row-3 gi-feature'
   },
   {
-    src: '/finished-front.jpeg',
+    src: asset('/finished-front.jpeg'),
     title: 'Cedar &amp; Stone Entry',
     loc: 'Wake County, NC',
     tag: 'Exterior',
     cls: 'gi-col-5 gi-row-2'
   },
   {
-    src: '/gen-kitchen.png',
+    src: asset('/gen-kitchen.png'),
     title: 'Kitchen Cabinet Refinish',
     loc: 'Raleigh, NC',
     tag: 'Cabinets',
     cls: 'gi-col-5'
   },
   {
-    src: '/detail-navy.jpeg',
+    src: asset('/detail-navy.jpeg'),
     title: 'Custom Trim Work',
     loc: 'Board &amp; Batten · Sage',
     tag: 'Detail',
     cls: 'gi-col-4'
   },
   {
-    src: '/in-progress-wide.jpeg',
+    src: asset('/in-progress-wide.jpeg'),
     title: 'Prep &amp; Protect',
     loc: 'In progress',
     tag: 'Process',
     cls: 'gi-col-4 gi-row-2'
   },
   {
-    src: '/in-progress-ladder.jpeg',
+    src: asset('/in-progress-ladder.jpeg'),
     title: 'Hand-rolled Siding',
     loc: 'In progress',
     tag: 'Process',
     cls: 'gi-col-4 gi-row-2'
   },
   {
-    src: '/gen-cottage.png',
+    src: asset('/gen-cottage.png'),
     title: 'Sage Cottage Refresh',
     loc: 'Chapel Hill, NC',
     tag: 'Exterior',
     cls: 'gi-col-4'
   },
   {
-    src: '/gen-interior.png',
+    src: asset('/gen-interior.png'),
     title: 'Interior Repaint',
     loc: 'Cary, NC',
     tag: 'Interior',
     cls: 'gi-col-4'
   },
   {
-    src: '/gen-commercial.png',
+    src: asset('/gen-commercial.png'),
     title: 'Storefront Repaint',
     loc: 'Durham, NC',
     tag: 'Commercial',

@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Google } from './Icon'
+import { asset } from '../lib/asset'
 
 const areas = [
   'Raleigh', 'Durham', 'Cary', 'Chapel Hill',
@@ -30,7 +31,7 @@ export default function Footer() {
         <div className="footer__top">
           <div>
             <div className="footer__brand">
-              <img src="/logo.jpeg" alt="" className="footer__logo" />
+              <img src={asset('/logo.jpeg')} alt="" className="footer__logo" />
               <div className="footer__brand-text">
                 Smith House Painting
                 <span className="footer__brand-sub">and Remodeling LLC</span>

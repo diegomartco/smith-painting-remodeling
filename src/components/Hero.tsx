@@ -1,5 +1,6 @@
 import { motion } from 'motion/react'
 import { ArrowRight, Phone, Check } from './Icon'
+import { asset } from '../lib/asset'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -61,8 +62,8 @@ export default function Hero() {
         >
           <video
             className="hero__video"
-            src="/hero-video.mp4"
-            poster="/finished-front.jpeg"
+            src={asset('/hero-video.mp4')}
+            poster={asset('/finished-front.jpeg')}
             autoPlay
             muted
             loop

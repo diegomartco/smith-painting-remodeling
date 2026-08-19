@@ -1,5 +1,6 @@
 import { motion } from 'motion/react'
 import { ArrowRight } from './Icon'
+import { asset } from '../lib/asset'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -13,7 +14,7 @@ export default function Nav() {
     >
       <div className="container nav__inner">
         <a href="#top" className="nav__brand">
-          <img src="/logo.jpeg" alt="Smith House Painting and Remodeling" className="nav__logo" />
+          <img src={asset('/logo.jpeg')} alt="Smith House Painting and Remodeling" className="nav__logo" />
           <span className="nav__brand-text">
             <span className="nav__brand-name">Smith House Painting</span>
             <span className="nav__brand-sub">and Remodeling LLC</span>

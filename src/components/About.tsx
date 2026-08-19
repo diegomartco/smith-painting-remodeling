@@ -1,5 +1,6 @@
 import { motion } from 'motion/react'
 import { Check } from './Icon'
+import { asset } from '../lib/asset'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -23,7 +24,7 @@ export default function About() {
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 1.1, ease }}
         >
-          <img src="/gen-paintbrush.png" alt="Macro detail of a Smith House Painting brushstroke on cedar trim. Detail of finished work — board and batten siding by Smith House Painting" />
+          <img src={asset('/gen-paintbrush.png')} alt="Macro detail of a Smith House Painting brushstroke on cedar trim. Detail of finished work — board and batten siding by Smith House Painting" />
         </motion.div>
 
         <motion.div
